@@ -1,3 +1,9 @@
 A 
 B 
+<<<<<<< HEAD
 C 
+=======
+Rosa1 
+Rosa2 
+>>>>>>> rama-rosa
+D 
