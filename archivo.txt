@@ -1,5 +1,15 @@
 A 
 B 
+<<<<<<< HEAD
+C 
+=======
 Rosa1 
+<<<<<<< HEAD
 Verde1 
 Verde2 
+=======
+Rosa2 
+>>>>>>> rama-rosa
+D 
+>>>>>>> main
+E 
